@@ -1,0 +1,12 @@
+{
+  "name": "experiment-06-express-html-routes",
+  "version": "1.0.0",
+  "description": "Express server serving HTML files using fs module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
