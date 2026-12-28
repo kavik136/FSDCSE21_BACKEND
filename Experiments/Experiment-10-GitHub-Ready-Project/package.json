@@ -1,0 +1,14 @@
+{
+  "name": "experiment-10-student-api",
+  "version": "1.0.0",
+  "description": "Clean GitHub-ready Express + MongoDB Student Management API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mongoose": "^8.8.0"
+  }
+}
