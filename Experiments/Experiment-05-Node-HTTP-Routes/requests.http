@@ -1,0 +1,21 @@
+### GET all items
+GET http://localhost:3001/items
+
+### POST a new item
+POST http://localhost:3001/items
+Content-Type: application/json
+
+{
+  "name": "Calculator"
+}
+
+### PUT update item 1
+PUT http://localhost:3001/items/1
+Content-Type: application/json
+
+{
+  "name": "Spiral Notebook"
+}
+
+### DELETE item 2
+DELETE http://localhost:3001/items/2
