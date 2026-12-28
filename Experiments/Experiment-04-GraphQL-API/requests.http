@@ -1,0 +1,15 @@
+### Query hello and all students
+POST http://localhost:4000/graphql
+Content-Type: application/json
+
+{
+  "query": "{ hello students { id name course } }"
+}
+
+### Add a new student via mutation
+POST http://localhost:4000/graphql
+Content-Type: application/json
+
+{
+  "query": "mutation { addStudent(name: \"Riya\", course: \"IT\") { id name course } }"
+}
