@@ -1,0 +1,2 @@
+### Check HTTP server response, headers, and status code
+GET http://localhost:3000/
